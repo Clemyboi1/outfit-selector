@@ -146,7 +146,7 @@ async function generateOutfit() {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
-        "Authorization": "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"
+          "Authorization": "Bearer " + OPENAI_API_KEY"
       },
       body: JSON.stringify({
         model: "gpt-4o-mini",
